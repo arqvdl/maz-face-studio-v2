@@ -1,0 +1,6 @@
+{
+  "name": "MAZ Face Studio v2",
+  "description": "استودیو کنترل چهره و انیمیشن زنده کیمیا با مش دوبعدی، وب‌کم مدیاپایپ، لاین صدا و خروجی آماده کولب",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
